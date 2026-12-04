@@ -58,7 +58,8 @@ flowchart TD
 
 ## Deployment
 
-The app is deployed on **Streamlit Community Cloud**: **<add your app URL here>**.
+The app is deployed on **Streamlit Community Cloud**: **https://tower-site-assistant-jytxs8wiyzkqtpu5vcnqth.streamlit.app/**  
+Source repository: https://github.com/UmerAsghar-bit/tower-site-assistant
 
 Step-by-step instructions are in [`../DEPLOY.md`](../DEPLOY.md):
 - **Repository root:** `Tower_Site_Workshop/`
