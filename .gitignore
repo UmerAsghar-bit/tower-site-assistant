@@ -1,0 +1,10 @@
+# Secrets: never commit API keys
+.env
+.streamlit/secrets.toml
+
+# Generated / runtime files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+solution/uploads/
+faiss_index/

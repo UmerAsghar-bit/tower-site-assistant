@@ -1,0 +1,17 @@
+test_id,system,k_chunks,retrieved_sections,expected_sections,precision_at_k,recall_at_k,mrr,ext_precision_at_k,ext_recall_at_k,ext_mrr
+T01,basic,5,EM-02;TG-02;EM-05;EM-01;EM-04,EM-02,0.2,1.0,1.0,0.4,1.0,1.0
+T01,advanced,5,EM-02;TG-02;SOP-06,EM-02,0.333,1.0,1.0,0.667,1.0,1.0
+T02,basic,5,EM-05;EM-02;EM-01;EM-04;EM-03,EM-05,0.2,1.0,1.0,0.2,0.5,1.0
+T02,advanced,5,EM-05;TG-04;SOP-06,EM-05,0.333,1.0,1.0,0.667,1.0,1.0
+T05,basic,5,EM-04;TG-03;EM-02;EM-07;EM-03,EM-02;SOP-04;TG-02,0.2,0.333,0.333,0.2,0.167,0.333
+T05,advanced,5,EM-02;EM-05;EM-04;TG-02;TG-04,EM-02;SOP-04;TG-02,0.4,0.667,1.0,0.4,0.333,1.0
+T07,basic,5,EM-02;EM-04;TG-03;EM-03,EM-03;TG-03,0.5,1.0,0.333,0.75,1.0,0.5
+T07,advanced,5,TG-03;EM-03;EM-02,EM-03;TG-03,0.667,1.0,1.0,0.667,0.667,1.0
+T08,basic,5,TG-05;EM-07;EM-03;SOP-06,EM-07;SOP-06;TG-05,0.75,1.0,1.0,0.75,0.75,1.0
+T08,advanced,5,TG-05;EM-07;SOP-06,EM-07;SOP-06;TG-05,1.0,1.0,1.0,1.0,0.75,1.0
+T09,basic,5,SOP-05;SOP-09;EM-02;TG-03,SOP-05,0.25,1.0,1.0,0.25,0.333,1.0
+T09,advanced,5,SOP-05;EM-07;EM-02;EM-03;TG-03,SOP-05,0.2,1.0,1.0,0.2,0.333,1.0
+T10,basic,5,EM-02;EM-04;EM-03;SOP-08,EM-09;SOP-08,0.25,0.5,0.25,0.5,0.5,1.0
+T10,advanced,5,EM-02;EM-04;SOP-08;EM-03,EM-09;SOP-08,0.25,0.5,0.333,0.5,0.5,1.0
+MEAN,basic,5,,,0.336,0.833,0.702,0.436,0.607,0.833
+MEAN,advanced,5,,,0.455,0.881,0.905,0.586,0.655,1.0
